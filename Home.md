@@ -1,0 +1,13 @@
+# Welcome to the mini-JS wiki!
+
+Топики:
+* `for (const key in obj), for (const value of array)`
+* `Object.keys(), Object.values()`
+* Array methods (`find, map, filter, forEach, reduce`)
+* Obj destructing `const { a, b } = { a: 10, b: 35 }`
+* Spread `[...array, 3] {...obj, a: 10 } fun(...args)`
+* `? :`
+* `&&, ||, ?? operators`
+* `obj?.[key]`
+* `require, module.exports, import, export`
+
