@@ -1,7 +1,7 @@
 # Welcome to the mini-JS wiki!
 
 Топики:
-* [`for (const key in obj), for (const value of array)`](ForIn)
+* [`for (const key in obj), for (const value of array)`](For in & For of)
 * [`Object.keys(), Object.values()`](ObjKeys)
 * [Array methods (`find, map, filter, forEach, reduce`)](Array methods)
 * Obj destructing `const { a, b } = { a: 10, b: 35 }`
