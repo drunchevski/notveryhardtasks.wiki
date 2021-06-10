@@ -3,7 +3,7 @@
 Топики:
 * [`for (const key in obj), for (const value of array)`](ForIn)
 * [`Object.keys(), Object.values()`](ObjKeys)
-* Array methods (`find, map, filter, forEach, reduce`)
+* [Array methods (`find, map, filter, forEach, reduce`)](Array methods)
 * Obj destructing `const { a, b } = { a: 10, b: 35 }`
 * Spread `[...array, 3] {...obj, a: 10 } fun(...args)`
 * `? :`
