@@ -8,6 +8,6 @@
 * [Spread `[...array, 3] {...obj, a: 10 } fun(...args)`](Spread)
 * [`? :`](Ternary-operator)
 * [`&&, ||, ??`](Logical-operators)
-* `obj?.[key]`
+* [`obj?.[key]`](Optional-Chaining-operator)
 * `require, module.exports, import, export`
 
