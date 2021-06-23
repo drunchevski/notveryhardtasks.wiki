@@ -7,7 +7,7 @@
 * [Obj destructing `const { a, b } = { a: 10, b: 35 }`](Object-destructing)
 * [Spread `[...array, 3] {...obj, a: 10 } fun(...args)`](Spread)
 * [`? :`](Ternary-operator)
-* `&&, ||, ?? operators`
+* [`&&, ||, ??`](Logical-operators)
 * `obj?.[key]`
 * `require, module.exports, import, export`
 
