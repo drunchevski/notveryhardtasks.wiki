@@ -6,7 +6,7 @@
 * [Array methods (`find, map, filter, forEach, reduce`)](Array-methods)
 * [Obj destructing `const { a, b } = { a: 10, b: 35 }`](Object-destructing)
 * [Spread `[...array, 3] {...obj, a: 10 } fun(...args)`](Spread)
-* `? :`
+* [`? :`](?:)
 * `&&, ||, ?? operators`
 * `obj?.[key]`
 * `require, module.exports, import, export`
