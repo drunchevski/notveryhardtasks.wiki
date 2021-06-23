@@ -9,5 +9,5 @@
 * [`? :`](Ternary-operator)
 * [`&&, ||, ??`](Logical-operators)
 * [`obj?.[key]`](Optional-Chaining-operator)
-* `require, module.exports, import, export`
+* [`require, module.exports, import, export`](https://learn.javascript.ru/import-export)
 
