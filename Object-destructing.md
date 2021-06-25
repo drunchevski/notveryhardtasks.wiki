@@ -20,7 +20,7 @@ const veryVeryVeryLongNamedObject = { sad: 😔, woow: 😮, kakaha: 💩 };
 
 const fun = (veryVeryVeryLongNamedArgument) => {
   const decoratedGovno = `💎${veryVeryVeryLongNamedArgument.kakaha}💎`
-  return { veryVeryVeryLongNamedArgument.sad, veryVeryVeryLongNamedArgument.woow, decoratedGovno };
+  return { sad: veryVeryVeryLongNamedArgument.sad, woow: veryVeryVeryLongNamedArgument.woow, decoratedGovno };
 }
 
 fun(veryVeryVeryLongNamedObject)
